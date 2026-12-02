@@ -197,4 +197,16 @@
         <enabled>true</enabled>
         <name>ViewTrustMeasures</name>
     </userPermissions>
+    <userPermissions>
+    <enabled>false</enabled>
+    <name>CustomizeApplication</name>
+</userPermissions>
+<userPermissions>
+    <enabled>false</enabled>
+    <name>ModifyMetadata</name>
+</userPermissions>
+<userPermissions>
+    <enabled>false</enabled>
+    <name>ManageInteraction</name>
+</userPermissions>
 </Profile>
