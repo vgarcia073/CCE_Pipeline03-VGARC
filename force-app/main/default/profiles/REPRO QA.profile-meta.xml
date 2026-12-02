@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Profile xmlns="http://soap.sforce.com/2006/04/metadata"
-      xmlns:n1="http://www.w3.org/2001/XMLSchema-instance">
+<Profile xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:n1="http://www.w3.org/2001/XMLSchema-instance">
     <custom>true</custom>
-    <description n1:nil="true" />
-    <loginHours n1:nil="true" />
+    <description n1:nil="true"/>
+    <loginHours n1:nil="true"/>
     <userLicense>Salesforce</userLicense>
     <userPermissions>
         <enabled>true</enabled>
@@ -198,15 +197,15 @@
         <name>ViewTrustMeasures</name>
     </userPermissions>
     <userPermissions>
-    <enabled>false</enabled>
-    <name>CustomizeApplication</name>
-</userPermissions>
-<userPermissions>
-    <enabled>false</enabled>
-    <name>ModifyMetadata</name>
-</userPermissions>
-<userPermissions>
-    <enabled>false</enabled>
-    <name>ManageInteraction</name>
-</userPermissions>
+        <enabled>false</enabled>
+        <name>CustomizeApplication</name>
+    </userPermissions>
+    <userPermissions>
+        <enabled>false</enabled>
+        <name>ModifyMetadata</name>
+    </userPermissions>
+    <userPermissions>
+        <enabled>false</enabled>
+        <name>ManageInteraction</name>
+    </userPermissions>
 </Profile>
