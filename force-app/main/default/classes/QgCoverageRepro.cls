@@ -10,3 +10,4 @@ public with sharing class QgCoverageRepro {
     public static Integer uncoveredA(Integer x) { return x + 90; }
     public static Integer uncoveredB(Integer x) { return x + 91; }
 }
+// repro run
